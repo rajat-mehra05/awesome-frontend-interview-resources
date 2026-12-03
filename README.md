@@ -9,6 +9,7 @@ A curated collection of resources for frontend developers preparing for intervie
 
 ### Core Concepts
 
+- [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) - Safe-integer limits, JSON parsing precision and identifier representation in JavaScript.
 - [Boring Education](https://www.theboringeducation.com/)
 - [Quiz on Advanced JS Error Mastery](https://danlevy.net/quiz-advanced-js-error-mastery/)
 - [Namaste JavaScript series on YouTube](https://www.youtube.com/watch?v=pN6jk0uUrD8) by Akshay Saini
