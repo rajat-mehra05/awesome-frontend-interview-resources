@@ -144,6 +144,8 @@ A curated collection of resources for frontend developers preparing for intervie
 - [Enthire](https://enthire.co/)
 - [Talent.io](https://www.talent.io/p/en-fr/home)
 - [Jobs in JS](https://jobsinjs.com/) - Job board for JavaScript developers.
+- [Tivrin](https://tivrin.com/jobs) - Global direct-employer job search indexing 600,000+ live roles across 33,000+ company career portals with 1-click ATS autofill, stated-pay benchmarks, and open-source ATS resume templates.
+
 
 ### Freelance
 
