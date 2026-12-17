@@ -63,6 +63,7 @@ A curated collection of resources for frontend developers preparing for intervie
 - [React interview coding questions](https://github.com/shrutikapoor08/react-coding-interview-questions) by [Shruti Kapoor](https://github.com/shrutikapoor08)
 - [Top 155 React Interview questions](https://www.fullstack.cafe/interview-questions/react)
 - [BigFrontend.Dev](https://bigfrontend.dev/react) for React
+- [React & Frontend Interview Questions](https://invisipilot.com/interview-questions/react-frontend-interview-questions) - Free guide to common React and frontend interview questions with answers.
 
 ### Learning Resources
 
