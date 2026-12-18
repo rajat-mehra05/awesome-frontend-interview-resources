@@ -108,6 +108,7 @@ A curated collection of resources for frontend developers preparing for intervie
 
 - [Pramp](https://www.pramp.com/#/)
 - [Interviewing.io](https://interviewing.io/)
+- [AI Mock Interview](https://aimockinterview.app) - Free online AI mock interview practice with instant feedback on every answer
 
 ### Interview Experiences
 
